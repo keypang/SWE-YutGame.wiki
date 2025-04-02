@@ -18,3 +18,5 @@
 ## Commit Convention
 * Commit 앞에 해당하는 이슈 번호 추가 
 * Type: Commit 설명 (ex: [#1] Feat: 말 이동 구현)
+## Branch Convention
+* Type/issue-num-간단한 설명 (ex: feat/1-player)
