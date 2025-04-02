@@ -1,6 +1,5 @@
 # Code Convention
 ## Java Naming rule
-***
 * 클래스/파일명 : PascalCase
 (ex: UserAccount)
 * 변수명 : camelCase
